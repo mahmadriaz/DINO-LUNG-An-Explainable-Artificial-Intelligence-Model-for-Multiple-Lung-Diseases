@@ -57,7 +57,7 @@ The notebook uses Python, PyTorch, torchvision, NumPy, scikit-learn, Matplotlib 
 
 ### Reproducing the reported experiment
 
-**The supplied notebook defaults to 15 epochs. The archived internal results below were obtained with 9 epochs.** Set `epochs: int = 9` in the configuration cell to follow the reported schedule.
+**The supplied notebook defaults to 15 epochs.
 
 The notebook generates stratified partitions from the input folder. It does not automatically load the three CSV manifests. The order of files can change across systems, even with a fixed seed. For exact partition reuse, construct the training, validation and test sample lists from the corresponding manifests instead of regenerating the split. Check the exported `split.csv` against the archived assignments before comparing results.
 
